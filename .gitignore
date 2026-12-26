@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Compiled binaries and packaged releases in builds/
+builds/linux/flame-connect
+builds/windows/flame-connect-windows-x64/
+builds/**/*.tar.gz
+builds/**/*.zip
+builds/**/*.exe
+builds/**/*.dll
+
+# OS / editor files
+.DS_Store
+Thumbs.db

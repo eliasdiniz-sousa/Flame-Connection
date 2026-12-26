@@ -1,0 +1,9 @@
+=== Flame Connect para Windows (x64) ===
+
+1. Extraia TODOS os arquivos juntos na mesma pasta:
+   - flame-connect.exe
+   - wintun.dll
+   - start-flame-connect.bat
+2. Clique duas vezes em start-flame-connect.bat (ele pede permissão de Administrador automaticamente).
+3. Crie uma rede ou cole o código "flame://..." enviado pelo host.
+4. No Minecraft Java: Esc -> Abrir para LAN (ou Conexão Direta: 10.77.0.1:<porta>).

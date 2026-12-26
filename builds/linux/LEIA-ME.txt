@@ -1,0 +1,15 @@
+=== Flame Connect para Linux / Omarchy (x86_64) ===
+
+INSTALAR (recomendado — libera rodar sem sudo e configura o UFW se ativo):
+  ./instalar.sh
+  flame-connect
+
+TESTAR SEM INSTALAR:
+  ./rodar.sh
+
+COMO JOGAR MINECRAFT:
+1. O Host clica em "Criar Rede Virtual" e depois em "Copiar Convite".
+2. Os amigos colam o código "flame://..." em "Entrar em Rede".
+3. No Minecraft Java: Esc -> Abrir para LAN (ou Conexão Direta: 10.77.0.1:<porta>).
+4. Se o firewall UFW estiver ativo no Linux do Host:
+   sudo ufw allow in on flame0
